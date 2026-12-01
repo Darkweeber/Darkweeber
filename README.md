@@ -5,10 +5,6 @@
   Hastane bilgi sistemleri, entegrasyonlar ve Bilgi İşlem ekiplerinin işini kolaylaştıran araçlar üzerine çalışıyorum.
 </p>
 
-<p align="center">
-  <a href="https://darkweeber.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolyo-darkweeber.github.io-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolyo"></a>
-</p>
-
 ---
 
 ### 🧑‍💻 Hakkımda
@@ -45,7 +41,6 @@
 | [**Bilgi İşlem Araç Kutusu**](https://github.com/Darkweeber/bilgi-islem-arac-kutusu) | Hastane BT birimleri için PowerShell modülü ve menü: sistem/envanter raporu, ağ testi, yazıcı kuyruğu sıfırlama, geçici dosya temizliği. Pester testleri ve CI ile. | PowerShell · Pester · GitHub Actions |
 | [**Nöbet ve Duyuru Panosu**](https://github.com/Darkweeber/hastane-nobet-panosu) | Hastane TV ekranları için günün nöbetçileri ve duyurular; yönetim sayfası, JSON içe/dışa aktarma — [canlı demo](https://darkweeber.github.io/hastane-nobet-panosu/). | JavaScript · HTML · CSS |
 | [**Hastane Görüşme Formu**](https://github.com/Darkweeber/hastane-gorusme-formu) | Başhekim / İdari-Mali İşler Müdürü ile görüşme talebi için sunucusuz web formu. | HTML · CSS · FormSubmit |
-| [**Portfolyo**](https://github.com/Darkweeber/portfolio) | Kişisel portfolyo sitesi — [canlı gör](https://darkweeber.github.io/portfolio/). | HTML · CSS · JS |
 
 ### 📫 İletişim
 
